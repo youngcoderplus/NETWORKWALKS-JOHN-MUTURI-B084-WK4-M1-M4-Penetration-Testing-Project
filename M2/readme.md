@@ -63,9 +63,11 @@ The encryption analysis established that all three documents were password-prote
 
 **Evidence:**
 
-- `encryptionanalysis/screenshots/pdfsinfo.png`
-- `encryptionanalysis/screenshots/qpdf1.png`
-- `encryptionanalysis/screenshots/qpdf2.png`
+![PDF File Information](encryptionanalysis/screenshots/pdfsinfo.png)
+
+![QPDF Encryption Analysis - PDF 1](encryptionanalysis/screenshots/qpdf1.png)
+
+![QPDF Encryption Analysis - PDF 2](encryptionanalysis/screenshots/qpdf2.png)
 
 ## 4. Password Hash Extraction
 
@@ -123,7 +125,7 @@ All three hashes were saved for use in the password recovery stage.
 
 **Evidence:**
 
-- `hashextraction/screenshots/hashes.png`
+![Extracted PDF Password Hashes](hashextraction/screenshots/hashes.png)
 
 ## 5. Password Recovery
 
@@ -161,8 +163,9 @@ The recovered credentials were recorded in the local `passwords.txt` file for ve
 
 **Evidence:**
 
-- `passwordrecovery/screenshots/pdf1.png`
-- `passwordrecovery/screenshots/pdf2&3.png`
+![Password Recovery - Patient Report 1](passwordrecovery/screenshots/pdf1.png)
+
+![Password Recovery - Patient Reports 2 and 3](passwordrecovery/screenshots/pdf2&3.png)
 
 ## 6. Verification and Decryption
 
@@ -194,10 +197,13 @@ All three files opened successfully without password prompts, confirming that th
 
 **Evidence:**
 
-- `verififcation/screenshots/decrypting.png`
-- `verififcation/screenshots/pdf1ver.png`
-- `verififcation/screenshots/pdf2ver.png`
-- `verififcation/screenshots/pdf3ver.png`
+![PDF Decryption Process](verififcation/screenshots/decrypting.png)
+
+![Patient Report 1 Verification](verififcation/screenshots/pdf1ver.png)
+
+![Patient Report 2 Verification](verififcation/screenshots/pdf2ver.png)
+
+![Patient Report 3 Verification](verififcation/screenshots/pdf3ver.png)
 
 ## 7. Tools and Technologies Used
 
@@ -235,7 +241,6 @@ The successful recovery and verification of all three documents fulfilled the ma
 ## 10. Evidence and Project Structure
 
 The project contains separate folders for each assessment stage:
-
 
 **Evidence handling:** Passwords, extracted hashes, and decrypted patient reports are retained separately as assessment evidence. They should not be exposed in a public repository unless their contents have been confirmed as synthetic and approved for publication.
 
