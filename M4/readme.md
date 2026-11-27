@@ -184,9 +184,17 @@ The testing demonstrated that the login mechanism could be manipulated to bypass
 
 ### Evidence
 
-- `screenshots/M1/sqlerror.png` – MySQL syntax error returned after unexpected input.
-- `screenshots/M1/repeater.png` – Burp Suite Repeater showing the test request.
-- `screenshots/M1/burpresponse.png` – Server response during authentication testing.
+**SQL Injection Error**
+
+![SQL Error](screenshots/M1/sqlerror.png)
+
+**Burp Suite Repeater**
+
+![Burp Suite Repeater](screenshots/M1/repeater.png)
+
+**Burp Suite Response**
+
+![Burp Suite Response](screenshots/M1/burpresponse.png)
 
 ### Recommended Remediation
 
@@ -247,9 +255,17 @@ This confirmed that the authentication bypass had succeeded in the training envi
 
 ### Evidence
 
-- `screenshots/M1/repeater.png`
-- `screenshots/M1/burpresponse.png`
-- Patient Portal lab reports page screenshot.
+**Burp Suite Repeater**
+
+![Authentication Bypass Request](screenshots/M1/repeater.png)
+
+**Burp Suite Response**
+
+![Authentication Bypass Response](screenshots/M1/burpresponse.png)
+
+**Patient Portal lab reports page screenshot.**
+
+<!-- Insert the actual Patient Portal screenshot path here when available. -->
 
 ### Recommended Remediation
 
@@ -311,12 +327,27 @@ All three decrypted files opened without requiring passwords.
 
 ### Evidence
 
-- `screenshots/M2/pdfsinfo.png` – Initial PDF file information.
-- `screenshots/M2/qpdf1.png` – PDF encryption examination.
-- `screenshots/M2/hashes.png` – Password hash extraction.
-- `screenshots/M2/pdf1.png` – Password recovery evidence.
-- `screenshots/M2/decrypting.png` – PDF decryption process.
-- Additional PDF recovery and verification screenshots are included in the M2 evidence folder.
+**Initial PDF File Information**
+
+![PDF Information](screenshots/M2/pdfsinfo.png)
+
+**QPDF Encryption Examination**
+
+![QPDF Encryption Analysis](screenshots/M2/qpdf1.png)
+
+**Password Hash Extraction**
+
+![Extracted PDF Password Hashes](screenshots/M2/hashes.png)
+
+**Password Recovery – Patient Report 1**
+
+![PDF Password Recovery](screenshots/M2/pdf1.png)
+
+**PDF Decryption Process**
+
+![PDF Decryption](screenshots/M2/decrypting.png)
+
+Additional PDF recovery and verification screenshots are included in the M2 evidence folder.
 
 ### Recommended Remediation
 
@@ -361,7 +392,9 @@ In this assessment, the comment provided a clue that guided further investigatio
 
 ### Evidence
 
-- `screenshots/M3/exiftool.png` – ExifTool output showing the PDF metadata and developer comment.
+**ExifTool Metadata Examination**
+
+![ExifTool Metadata](screenshots/M3/exiftool.png)
 
 ### Recommended Remediation
 
@@ -411,8 +444,13 @@ This demonstrated that a sensitive database backup was accessible through the we
 
 ### Evidence
 
-- `screenshots/M3/dbbackup.png` – Evidence of the exposed database backup.
-- `screenshots/M3/exiftool.png` – Metadata clue that led to the investigation.
+**Exposed Database Backup**
+
+![Exposed Database Backup](screenshots/M3/dbbackup.png)
+
+**Metadata Clue Leading to the Directory**
+
+![Metadata Evidence](screenshots/M3/exiftool.png)
 
 ### Recommended Remediation
 
@@ -471,8 +509,13 @@ The exposure of these records could result in:
 
 ### Evidence
 
-- `screenshots/M3/staffsalaries.png` – Staff records and salary information.
-- `screenshots/M3/shareholders.png` – Shareholder and ownership information.
+**Staff Records and Salary Information**
+
+![Staff Salary Records](screenshots/M3/staffsalaries.png)
+
+**Shareholder and Ownership Information**
+
+![Shareholder Information](screenshots/M3/shareholders.png)
 
 ### Recommended Remediation
 
